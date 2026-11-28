@@ -16,13 +16,12 @@ them by itself every day.
 | **Kidou Senshi Gundam SEED** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
 | **Kinnikuman II-Sei - Dream Tag Match** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-11-26 | 2026-11-26 | none |  |
 | **SD Gundam - Emotional Jam** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
-| **Senkaiden Ni - TV Animation Senkaiden Houshin Engi Yori** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-27 | 2026-11-27 | none |  |
 | **Senkaiden - TV Animation Senkaiden Houshin Engi Yori** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-27 | 2026-11-27 | none |  |
 | **Shaman King - Asu e no Ishi** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-26 | 2026-11-26 | none |  |
 | **Slither Link** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
 | **Taikyoku Igo - Heisei Kiin** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
 
-8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+7 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
