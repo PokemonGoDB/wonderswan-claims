@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Fever - Sankyo Koushiki Pachinko Simulation for WonderSwan",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-01",
+      "updated": "2026-12-01",
+      "note": ""
+    },
+    {
       "game": "Kidou Senshi Gundam SEED",
       "system": "WonderSwan Color",
       "who": "PokemonGoDB",
