@@ -13,11 +13,10 @@ them by itself every day.
 <!-- board:start -->
 | Game | System | Who | Language | Status | Since | Last update | Patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Golden Axe** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-02 | 2026-12-02 | none |  |
 | **Kidou Senshi Gundam SEED** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
 | **SD Gundam - Emotional Jam** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-11-28 | 2026-11-28 | none |  |
 
-3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
