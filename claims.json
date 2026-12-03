@@ -1,4 +1,15 @@
 {
   "schema": 1,
-  "claims": []
+  "claims": [
+    {
+      "game": "Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha",
+      "system": "WonderSwan Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-03",
+      "updated": "2026-12-03",
+      "note": ""
+    }
+  ]
 }
