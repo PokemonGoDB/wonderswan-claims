@@ -1,15 +1,4 @@
 {
   "schema": 1,
-  "claims": [
-    {
-      "game": "SD Gundam - Emotional Jam",
-      "system": "WonderSwan",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-11-28",
-      "updated": "2026-11-28",
-      "note": ""
-    }
-  ]
+  "claims": []
 }
