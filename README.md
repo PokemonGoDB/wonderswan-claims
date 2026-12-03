@@ -11,7 +11,18 @@ them by itself every day.
 ## In progress
 
 <!-- board:start -->
-_Nobody has claimed a game yet._
+| Game | System | Who | Language | Status | Since | Last update | Patches already out | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Kidou Senshi Gundam - Giren no Yabou - Tokubetsu Hen - Aoki Hoshi no Hasha** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | [mariovirgili English v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/Giren_0.9) |  |
+| **Mobile Suit Gundam MSVS** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
+| **SD Gundam Eiyuu Den - Kishi Densetsu** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | [mariovirgili English v0.9.1](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/KishiDensetsu_0.9) |  |
+| **SD Gundam Eiyuu Den - Musha Densetsu** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | [mariovirgili English v0.9](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MushaDensetsu_0.9) |  |
+| **SD Gundam G Generation - Mono-Eye Gundams** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | [mariovirgili English v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/MonoEyeGundams_0.9.1) |  |
+| **SD Gundam Gashapon Senki - Episode 1** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
+| **SD Gundam - Operation U.C.** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | [mariovirgili English v0.9.2](https://github.com/mariovirgili/WonderSwanColor-AI_Translation/releases/tag/v0.9.1) |  |
+| **Super Robot Taisen Compact** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
+
+8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
