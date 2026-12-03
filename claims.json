@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Kidou Senshi Gundam SEED",
-      "system": "WonderSwan Color",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-11-28",
-      "updated": "2026-11-28",
-      "note": ""
-    },
-    {
       "game": "SD Gundam - Emotional Jam",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
