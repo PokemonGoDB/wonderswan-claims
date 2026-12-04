@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Crazy Climber",
-      "system": "WonderSwan",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-04",
-      "updated": "2026-12-04",
-      "note": ""
-    },
-    {
       "game": "Flash Koibito-kun",
       "system": "WonderSwan Color",
       "who": "PokemonGoDB",
