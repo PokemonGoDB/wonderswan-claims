@@ -21,6 +21,15 @@ them by itself every day.
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
 
+## No translation needed
+
+Games that were checked and turn out to be in English already, so there is nothing to translate. Do not claim
+these unless you find Japanese text the check below missed.
+
+| Game | System | Checked by | Date | What was checked |
+| --- | --- | --- | --- | --- |
+| **Tetris** (Japan), CRC32 `7B0CAEA9` | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | 2026-12-04 | Every screen in English: power-on and demo, all menus and options, Marathon, 40 lines and 3 min play, pause, game over, results, new-record name entry (A-Z, 0-9 and symbols only), all three rankings, credits, and two-console VS play. No Japanese text in the ROM and none in the graphics seen. |
+
 ## What people want
 
 Anyone can vote for the games they want translated at
