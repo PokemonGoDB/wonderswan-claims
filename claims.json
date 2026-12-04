@@ -1,15 +1,4 @@
 {
   "schema": 1,
-  "claims": [
-    {
-      "game": "SD Gundam Gashapon Senki - Episode 1",
-      "system": "WonderSwan",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-03",
-      "updated": "2026-12-03",
-      "note": ""
-    }
-  ]
+  "claims": []
 }
