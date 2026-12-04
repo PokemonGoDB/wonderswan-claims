@@ -13,11 +13,10 @@ them by itself every day.
 <!-- board:start -->
 | Game | System | Who | Language | Status | Since | Last update | Patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Mobile Suit Gundam MSVS** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
 | **SD Gundam Gashapon Senki - Episode 1** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
 | **Super Robot Taisen Compact** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-03 | 2026-12-03 | none |  |
 
-3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
