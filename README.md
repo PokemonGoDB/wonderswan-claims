@@ -15,10 +15,9 @@ them by itself every day.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Crazy Climber** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-04 | 2026-12-04 | none |  |
 | **Flash Koibito-kun** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-04 | 2026-12-04 | none |  |
-| **GunPey** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-04 | 2026-12-04 | none |  |
 | **Nobunaga no Yabou for WonderSwan** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-04 | 2026-12-04 | none |  |
 
-4 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
