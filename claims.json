@@ -20,6 +20,16 @@
       "since": "2026-12-04",
       "updated": "2026-12-04",
       "note": ""
+    },
+    {
+      "game": "Tetris",
+      "system": "WonderSwan Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-04",
+      "updated": "2026-12-04",
+      "note": ""
     }
   ]
 }
