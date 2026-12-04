@@ -29,6 +29,7 @@ these unless you find Japanese text the check below missed.
 
 | Game | System | Checked by | Date | What was checked |
 | --- | --- | --- | --- | --- |
+| **Crazy Climber** (Japan), CRC32 `C995274B` | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | 2026-12-04 | The only font is A-Z, digits and symbols; no Japanese text in the ROM. Seen: power-on demo, both modes (Arcade and WonderSwan), the top of all four buildings in both modes (helicopter, next building), two-player screens, game over, high-score name entry, and every graphics tile in the ROM. |
 | **GunPey** (Japan), CRC32 `A1656BBB` | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | 2026-12-04 | Every word is English lettering drawn as pictures; no font or text strings in the ROM. Seen: power-on demo, every mode (Endless, Stage, Puzzle, Free, Story), all 14 story scenes and the ending, results, records, cleared stages, CONGRATULATIONS!, two-console link play (character select, handicap, WIN/LOSE, RESULT), and all 83 compressed graphics. |
 | **Tetris** (Japan), CRC32 `7B0CAEA9` | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | 2026-12-04 | Every screen in English: power-on and demo, all menus and options, Marathon, 40 lines and 3 min play, pause, game over, results, new-record name entry (A-Z, 0-9 and symbols only), all three rankings, credits, and two-console VS play. No Japanese text in the ROM and none in the graphics seen. |
 
