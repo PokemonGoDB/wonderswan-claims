@@ -15,8 +15,9 @@ them by itself every day.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Terrors** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-05 | 2026-12-05 | none |  |
 | **Terrors 2** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-05 | 2026-12-05 | none |  |
+| **Ultraman - Hikari no Kuni no Shisha** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-05 | 2026-12-05 | none |  |
 
-2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
