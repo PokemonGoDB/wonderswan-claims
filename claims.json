@@ -1,15 +1,4 @@
 {
   "schema": 1,
-  "claims": [
-    {
-      "game": "Nobunaga no Yabou for WonderSwan",
-      "system": "WonderSwan",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-04",
-      "updated": "2026-12-04",
-      "note": ""
-    }
-  ]
+  "claims": []
 }
