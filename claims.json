@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Gekitou! Crash Gear Turbo - Gear Champion League",
+      "system": "WonderSwan Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-08",
+      "updated": "2026-12-08",
+      "note": ""
+    },
+    {
       "game": "Sangokushi for WonderSwan",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
