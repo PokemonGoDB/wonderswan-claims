@@ -2,16 +2,6 @@
   "schema": 1,
   "claims": [
     {
-      "game": "Terrors",
-      "system": "WonderSwan",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-05",
-      "updated": "2026-12-05",
-      "note": ""
-    },
-    {
       "game": "Terrors 2",
       "system": "WonderSwan Color",
       "who": "mariovirgili",
