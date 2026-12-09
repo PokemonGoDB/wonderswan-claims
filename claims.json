@@ -92,6 +92,16 @@
       "note": "trial version (Taikenban); reuses our Star Hearts full-game English (star-hearts-v1.3)"
     },
     {
+      "game": "Trump Collection - Bottom-Up Teki Trump Seikatsu",
+      "system": "WonderSwan",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
       "game": "XI Little",
       "system": "WonderSwan Color",
       "who": "PokemonGoDB",
