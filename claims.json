@@ -2,9 +2,29 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Battle Spirit - Digimon Frontier",
+      "system": "WonderSwan Color",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
       "game": "Digimon Adventure Campaign",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Digimon Tamers - Battle Spirit Ver. 1.5",
+      "system": "WonderSwan Color",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-09",
@@ -32,6 +52,16 @@
       "note": ""
     },
     {
+      "game": "Kosodate Quiz - Dokodemo My Angel",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
       "game": "Kyousouba Ikusei Simulation - Keiba",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
@@ -42,9 +72,39 @@
       "note": ""
     },
     {
+      "game": "Mahjong Touryuumon",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
       "game": "Metakomi Theraphy - Nee Kiite!",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Moero!! Pro Yakyuu Rookies",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Morita Shougi for WonderSwan",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-09",
@@ -65,6 +125,26 @@
       "game": "Nice On",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Nihon Pro Mahjong Renmei Kounin - Tetsuman",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Pro Mahjong Kiwame for WonderSwan",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-09",
@@ -102,9 +182,9 @@
       "note": "trial version (Taikenban); reuses our Star Hearts full-game English (star-hearts-v1.3)"
     },
     {
-      "game": "Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi",
-      "system": "WonderSwan",
-      "who": "PokemonGoDB",
+      "game": "Tonpuusou",
+      "system": "WonderSwan Color",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-09",
@@ -115,6 +195,26 @@
       "game": "Trump Collection - Bottom-Up Teki Trump Seikatsu",
       "system": "WonderSwan",
       "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi",
+      "system": "WonderSwan",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
+      "game": "Turntablist - DJ Battle",
+      "system": "WonderSwan",
+      "who": "mariovirgili",
       "language": "English",
       "status": "working",
       "since": "2026-12-09",
