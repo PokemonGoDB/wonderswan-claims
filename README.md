@@ -16,6 +16,7 @@ them by itself every day.
 | **Digimon Adventure Campaign** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Dokodemo Hamster 3 - Odekake Saffron** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Gekitou! Crash Gear Turbo - Gear Champion League** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
+| **Kyousouba Ikusei Simulation - Keiba** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Metakomi Theraphy - Nee Kiite!** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Nazo Ou Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 | **Nice On** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
@@ -26,7 +27,7 @@ them by itself every day.
 | **Trump Collection - Bottom-Up Teki Trump Seikatsu** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **XI Little** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 
-12 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+13 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
