@@ -2,6 +2,16 @@
   "schema": 1,
   "claims": [
     {
+      "game": "Digimon Adventure Campaign",
+      "system": "WonderSwan",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-09",
+      "updated": "2026-12-09",
+      "note": ""
+    },
+    {
       "game": "Dokodemo Hamster 3 - Odekake Saffron",
       "system": "WonderSwan Color",
       "who": "PokemonGoDB",
