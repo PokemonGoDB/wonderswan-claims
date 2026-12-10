@@ -34,9 +34,8 @@ them by itself every day.
 | **Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Trump Collection - Bottom-Up Teki Trump Seikatsu** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
-| **XI Little** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 
-22 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+21 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
