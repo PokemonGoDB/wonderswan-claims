@@ -25,7 +25,6 @@ them by itself every day.
 | **Moero!! Pro Yakyuu Rookies** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Morita Shougi for WonderSwan** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Nazo Ou Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
-| **Nice On** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Nihon Pro Mahjong Renmei Kounin - Tetsuman** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Pro Mahjong Kiwame for WonderSwan** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Rhyme Rider Kerorican** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
@@ -40,7 +39,7 @@ them by itself every day.
 | **WonderSwan Handy Sonar** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **XI Little** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 
-26 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
