@@ -182,16 +182,6 @@
       "note": ""
     },
     {
-      "game": "Star Hearts - Hoshi to Daichi no Shisha - Taikenban",
-      "system": "WonderSwan Color",
-      "who": "PokemonGoDB",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-09",
-      "updated": "2026-12-09",
-      "note": "trial version (Taikenban); reuses our Star Hearts full-game English (star-hearts-v1.3)"
-    },
-    {
       "game": "Tonpuusou",
       "system": "WonderSwan Color",
       "who": "mariovirgili",
