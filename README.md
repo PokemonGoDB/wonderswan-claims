@@ -18,6 +18,7 @@ them by itself every day.
 | **Digimon Tamers - Battle Spirit Ver. 1.5** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Dokodemo Hamster 3 - Odekake Saffron** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Gekitou! Crash Gear Turbo - Gear Champion League** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
+| **Keiba Yosou Shien Soft - Yosou Shinkaron** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Kosodate Quiz - Dokodemo My Angel** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Kyousouba Ikusei Simulation - Keiba** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Mahjong Touryuumon** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
@@ -31,15 +32,17 @@ them by itself every day.
 | **Rhyme Rider Kerorican** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Shanghai Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Shin Nihon Pro Wrestling - Toukon Retsuden** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
+| **Shougi Touryuumon** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Soccer Yarou! - Challenge the World** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Star Hearts - Hoshi to Daichi no Shisha - Taikenban** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none | trial version (Taikenban); reuses our Star Hearts full-game English (star-hearts-v1.3) |
 | **Tonpuusou** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Trump Collection 2 - Bottom-Up Teki Sekaiisshuu no Tabi** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Trump Collection - Bottom-Up Teki Trump Seikatsu** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
+| **WonderSwan Handy Sonar** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **XI Little** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 
-25 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+28 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
