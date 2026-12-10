@@ -28,6 +28,8 @@ them by itself every day.
 | **Nice On** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Nihon Pro Mahjong Renmei Kounin - Tetsuman** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Pro Mahjong Kiwame for WonderSwan** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
+| **Rhyme Rider Kerorican** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
+| **Shanghai Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Shin Nihon Pro Wrestling - Toukon Retsuden** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Star Hearts - Hoshi to Daichi no Shisha - Taikenban** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none | trial version (Taikenban); reuses our Star Hearts full-game English (star-hearts-v1.3) |
 | **Tonpuusou** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
@@ -36,7 +38,7 @@ them by itself every day.
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **XI Little** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
 
-22 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+24 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
