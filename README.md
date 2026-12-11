@@ -14,10 +14,10 @@ them by itself every day.
 | Game | System | Who | Language | Status | Since | Last update | Patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Battle Spirit - Digimon Frontier** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
-| **Digimon Adventure Campaign** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
+| **Digimon Adventure Campaign** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |  |
 | **Digimon Tamers - Battle Spirit Ver. 1.5** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
-| **Gekitou! Crash Gear Turbo - Gear Champion League** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | none |  |
-| **Keiba Yosou Shien Soft - Yosou Shinkaron** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
+| **Gekitou! Crash Gear Turbo - Gear Champion League** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.0) |  |
+| **Keiba Yosou Shien Soft - Yosou Shinkaron** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) |  |
 | **Kosodate Quiz - Dokodemo My Angel** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Mahjong Touryuumon** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Moero!! Pro Yakyuu Rookies** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
