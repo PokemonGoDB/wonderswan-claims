@@ -29,10 +29,9 @@ them by itself every day.
 | **Shougi Touryuumon** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Soccer Yarou! - Challenge the World** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | none |  |
 | **Tonpuusou** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
-| **Trump Collection - Bottom-Up Teki Trump Seikatsu** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 
-18 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+17 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
