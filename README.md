@@ -14,21 +14,19 @@ them by itself every day.
 | Game | System | Who | Language | Status | Since | Last update | Patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Digimon Adventure Campaign** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-09 | 2026-12-09 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/digimon-adventure-campaign-v1.0) |  |
-| **Gekitou! Crash Gear Turbo - Gear Champion League** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-08 | 2026-12-08 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.0) |  |
 | **Keiba Yosou Shien Soft - Yosou Shinkaron** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) |  |
 | **Kosodate Quiz - Dokodemo My Angel** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Moero!! Pro Yakyuu Rookies** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Morita Shougi for WonderSwan** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Nihon Pro Mahjong Renmei Kounin - Tetsuman** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Pro Mahjong Kiwame for WonderSwan** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
-| **Rhyme Rider Kerorican** | WonderSwan Color | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.0) |  |
 | **Shanghai Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shanghai-pocket-v1.0) |  |
 | **Shougi Touryuumon** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0) |  |
 | **Soccer Yarou! - Challenge the World** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0) |  |
 | **Tonpuusou** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 
-14 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+12 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
