@@ -50,6 +50,16 @@
       "since": "2026-12-10",
       "updated": "2026-12-10",
       "note": ""
+    },
+    {
+      "game": "Tonpuusou",
+      "system": "WonderSwan Color",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-15",
+      "updated": "2026-12-15",
+      "note": ""
     }
   ]
 }
