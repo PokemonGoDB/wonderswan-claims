@@ -20,10 +20,9 @@ them by itself every day.
 | **Shanghai Pocket** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shanghai-pocket-v1.0) |  |
 | **Shougi Touryuumon** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0) |  |
 | **Soccer Yarou! - Challenge the World** | WonderSwan | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-10 | 2026-12-10 | [PokemonGoDB English v1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/soccer-yarou-v1.0) |  |
-| **Tonpuusou** | WonderSwan Color | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 | **Turntablist - DJ Battle** | WonderSwan | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-09 | 2026-12-09 | none |  |
 
-9 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+8 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json).
