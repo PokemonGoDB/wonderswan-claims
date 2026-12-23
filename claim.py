@@ -8,7 +8,7 @@
     claim.py wanted                    the games people voted for most, and whether each is free
 
 The list is claims.json in https://github.com/PokemonGoDB/wonderswan-claims. Reading needs nothing.
-Writing needs push access to that repository and a GitHub token: the GH_TOKEN or GITHUB_TOKEN
+Writing submits a public issue and needs an enrolled GitHub account and token: the GH_TOKEN or GITHUB_TOKEN
 environment variable, or a signed-in `gh` command. Python 3.8+, no packages.
 """
 import argparse
@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -38,10 +39,6 @@ SYSTEMS = {"wonderswan": "WonderSwan", "wonderswan_color": "WonderSwan Color"}
 LANGS = {"en": "English", "es": "Spanish", "it": "Italian", "fr": "French", "de": "German",
          "pt": "Portuguese", "ja": "Japanese", "zh": "Chinese", "ko": "Korean"}
 FIELDS = ("game", "system", "who", "language", "status", "since", "updated", "note")
-
-
-class Conflict(Exception):
-    pass
 
 
 def die(message, code=70):
@@ -120,46 +117,54 @@ def load(local, raw=False):
     return fix(json.loads(http(RAW + "claims.json").decode("utf-8"))), None
 
 
-def save(local, data, sha, message):
-    text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
-    if local:
-        with open(os.path.join(HERE, "claims.json"), "w", encoding="utf-8") as f:
-            f.write(text)
-        return
-    if not token():
-        die("no GitHub token. Sign in with `gh auth login`, or set GH_TOKEN, or edit the list by hand:\n  "
-            + EDIT_URL)
-    body = {"message": message, "branch": BRANCH, "sha": sha,
-            "content": base64.b64encode(text.encode("utf-8")).decode("ascii")}
-    try:
-        http("%s/repos/%s/contents/claims.json" % (API, REPO), token(), "PUT", body)
-    except urllib.error.HTTPError as e:
-        if e.code in (409, 422):
-            raise Conflict()
-        if e.code in (403, 404):
-            die("GitHub refused the change (%d). You need push access to %s; ask its owner to add you, "
-                "or edit by hand:\n  %s" % (e.code, REPO, EDIT_URL))
-        die("GitHub refused the change (%s)" % e)
-
-
 def change(local, edit):
-    """Run edit(data) -> commit message (or None for no change), retrying if someone else wrote first."""
-    for _ in range(5):
-        data, sha = load(local)
-        if not local and sha is None:
-            die("cannot write without a GitHub token (see --help)")
-        message = edit(data)
-        if message is None:
-            return
+    assert local
+    data, _ = load(True)
+    if edit(data):
+        with open(os.path.join(HERE, "claims.json"), "w", encoding="utf-8") as f:
+            f.write(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+
+
+load_claims = load
+
+
+def read(name, local):
+    assert local
+    with open(os.path.join(HERE, name), encoding="utf-8") as f:
+        return json.load(f), None
+
+
+REQUEST = "[claim.py] "
+
+
+def submit(args):
+    if not token():
+        die("Sign in with gh auth login or set GH_TOKEN to submit a public issue.")
+    game = need_game(Titles(False), args.game)
+    data = {k: v for k, v in vars(args).items() if k not in ("local", "run") and v is not None}
+    data["game"] = game
+    if not args.who and os.environ.get("WS_CLAIM_WHO"):
+        data["who"] = os.environ["WS_CLAIM_WHO"]
+    title = REQUEST + ("preview " if args.dry_run else "") + args.command + " " + game
+    url = "%s/repos/%s/issues" % (API, REPO)
+    try:
+        issue = json.loads(http(url, token(), "POST", {"title": title, "body": json.dumps(data)}))
+    except (OSError, ValueError) as e:
+        die("Cannot confirm submission (%s). Check https://github.com/%s/issues before retrying." % (e, REPO))
+    print("Request: " + issue["html_url"], flush=True)
+    for _ in range(30):
+        time.sleep(4)
         try:
-            save(local, data, sha, message)
-            return
-        except Conflict:
+            comments = json.loads(http("%s/%d/comments" % (url, issue["number"]), token()))
+        except (OSError, ValueError):
             continue
-    die("the list kept changing while writing; try again")
+        for comment in comments:
+            if comment["user"]["login"] == "github-actions[bot]" and comment["body"].startswith(REQUEST):
+                result = comment["body"][len(REQUEST):]
+                print(result)
+                return {"Accepted": 0, "Taken": 1, "Review": 3}.get(result.split(":", 1)[0], 70)
+    die("Result pending. Check the request above before retrying.", 75)
 
-
-# ---------------------------------------------------------------- titles
 
 def base(name):
     return re.sub(r"\s*\([^)]*\)", "", name).strip()
@@ -170,9 +175,9 @@ def norm(text):
 
 
 class Titles:
-    def __init__(self):
+    def __init__(self, local=True):
         path = os.path.join(HERE, "titles.json")
-        if os.path.exists(path):
+        if local and os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 rows = json.load(f)["titles"]
         else:
@@ -191,6 +196,8 @@ class Titles:
 
     def find(self, query):
         """Return (game, None) or (None, why)."""
+        if query in self.system:
+            return query, None
         if re.fullmatch(r"[0-9A-Fa-f]{8}", query.strip()):
             game = self.by_crc.get(query.strip().upper())
             return (game, None) if game else (None, "no title has the CRC32 %s" % query.upper())
@@ -511,6 +518,7 @@ def cmd_render(args):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--dry-run", action="store_true", help="preview a remote write without publishing changes")
     p.add_argument("--local", action="store_true", help="use the claims.json beside this script, not GitHub")
     p.add_argument("--who", help="your GitHub name (default: the signed-in GitHub account, or WS_CLAIM_WHO)")
     sub = p.add_subparsers(dest="command", required=True)
@@ -527,9 +535,9 @@ def main():
     s = sub.add_parser("claim", help="put your name on a game, or refresh your claim")
     s.add_argument("game")
     s.add_argument("--lang", help="default English")
-    s.add_argument("--note", help="anything the others should know, for example a version or a link")
+    s.add_argument("--note", help="short plain text progress note")
     s.add_argument("--status", choices=STATUSES, default="working")
-    s.add_argument("--anyway", action="store_true", help="claim even though someone else has")
+    s.add_argument("--anyway", action="store_true", help="request review for a shared claim")
     s.set_defaults(run=cmd_claim)
 
     s = sub.add_parser("done", aliases=["drop"], help="take your name off a game")
@@ -549,6 +557,10 @@ def main():
     s.set_defaults(run=cmd_render)
 
     args = p.parse_args()
+    if args.dry_run and (args.local or args.run not in (cmd_claim, cmd_done)):
+        p.error("--dry-run is for remote claim, or done requests")
+    if not args.local and args.run in (cmd_claim, cmd_done):
+        sys.exit(submit(args))
     sys.exit(args.run(args))
 
 

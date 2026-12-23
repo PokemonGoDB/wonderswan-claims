@@ -73,39 +73,41 @@ English add `--lang Spanish`; two people can hold the same game in different lan
 | `TAKEN` | 1 | Someone else is working on it. Do not start; ask them. |
 | `FREE, BUT ALREADY TRANSLATED` | 2 | Nobody is working on it, but someone has released a patch in that language. |
 
-Reading works for anyone. Changing the list needs push access to this repository and a signed-in
-[`gh`](https://cli.github.com/) command, or a token in `GH_TOKEN`. The command takes your name from that
-account; `--who NAME` overrides it.
+## Contributor pilot
 
-**Where the GitHub API cannot be written to** (some cloud agent sessions and locked-down networks block it,
-while an ordinary `git push` still works), change the file in a clone of this repository and push it:
+Reading is public. [Apply for access](https://github.com/PokemonGoDB/wonderswan-claims/issues/new?template=access.yml)
+to manage your own projects. No repository write access is needed.
+Update your copy once with the download above or `git pull --ff-only` in a clean clone.
+Sign in with `gh auth login` or use a token with Issues read and write permission.
+
+Writes open **public GitHub issues**. Keep private details out of notes. The bot processes only the
+original body. Editing or reopening a request will not apply it again. The CLI prints a link and waits
+up to about two minutes. Check that link before retrying.
+A preview that would require review closes automatically. Submit without `--dry-run` to request review.
+Exit codes are 0 for accepted, 1 for taken,
+3 for review, 70 for errors or rejection and 75 for pending. Try a preview without publishing changes:
 
 ```bash
-git clone https://github.com/PokemonGoDB/wonderswan-claims && cd wonderswan-claims
-python3 claim.py --local --who your-github-name claim "Blue Wing Blitz"
-git commit -am "your-github-name claims Blue Wing Blitz" && git push
+python3 claim.py --dry-run claim "Blue Wing Blitz"
 ```
 
-`--local` reads and writes the `claims.json` beside the script; `done` works the same way.
+- Claim, refresh, pause and drop your own projects. Use plain text notes. Shared claims
+  (`--anyway`), links in notes and more than ten current claims by default need review.
+- Use `done` after publishing. The separate WonderSwan catalog tracks releases.
+- For other sources or exceptions, a maintainer reviews the open issue. Without the CLI,
+  open a regular issue describing your project or correction.
 
-**No command line?** [Edit `claims.json` on GitHub](https://github.com/PokemonGoDB/wonderswan-claims/edit/main/claims.json)
-and add a block like this one inside `"claims": [ ... ]` (blocks are separated by commas). The game must be
-spelled as in [`titles.json`](titles.json), without the brackets:
+### Maintainers
 
-```json
-{
-  "game": "Blue Wing Blitz",
-  "system": "WonderSwan Color",
-  "who": "your-github-name",
-  "language": "English",
-  "status": "working",
-  "since": "2026-11-10",
-  "updated": "2026-11-10",
-  "note": ""
-}
-```
+Verify the application author and repository ownership. Use `gh api users/LOGIN --jq .id`
+and `gh api repos/OWNER/REPO --jq .id` to obtain numeric IDs. Add the account to
+[contributors.json](contributors.json) with a stable `who`, unique alternative `credits`
+and exact release repository names mapped to IDs. Keep names unique ignoring case.
+Remove the entry to disable automated requests. GitHub write access is separate. Source checks establish provenance, not file safety.
 
-If the file is broken after an edit, the Board run on the Actions tab fails and says which line is wrong.
+For exceptions, apply a reviewed correction manually or register a new source and have the
+contributor resubmit. Closing or editing the issue never authorizes a change. Check the
+board before retrying a failed run.
 
 ## For your AI agent
 
@@ -118,7 +120,7 @@ Before starting work on any WonderSwan game, run
 (claim.py: https://raw.githubusercontent.com/PokemonGoDB/wonderswan-claims/main/claim.py).
 - Exit code 1 (TAKEN): stop. Do not start the game. Tell me who has it.
 - Exit code 2 (ALREADY TRANSLATED): stop and ask me whether to go on.
-- Exit code 0: run  python3 claim.py claim "<game title>"  and then start.
+- Exit code 0: run  python3 claim.py claim "<game title>"  and start only after it is accepted.
 While working on a game for more than a few weeks, run the claim command again to refresh the date.
 When the patch is released, or the game is abandoned, run  python3 claim.py done "<game title>".
 When I ask what to translate next, run  python3 claim.py wanted --free  and show me the list.
