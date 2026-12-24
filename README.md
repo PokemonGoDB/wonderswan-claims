@@ -39,10 +39,10 @@ these unless you find Japanese text the check below missed.
 ## What people want
 
 Anyone can vote for the games they want translated at
-[swanrevival.com/translations/wanted](https://swanrevival.com/translations/wanted/): no account, one vote per
+[Retro Retold](https://retroretold.com/games/?show=open). No account is needed. You get one vote per
 game. That page shows the claims below beside each game. `python3 claim.py wanted` prints the totals with each
 game's state (`FREE`, `TAKEN by …`, `ALREADY TRANSLATED by …`); programs can read
-`https://swanrevival.com/api/wanted.json`.
+`https://retroretold.com/api/wanted.json`.
 
 ## Using it
 
